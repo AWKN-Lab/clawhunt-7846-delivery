@@ -1,0 +1,77 @@
+{
+  "version": "5.0.0",
+  "images": [
+    "02_assets/asphalt_04_diff_1k.jpg",
+    "02_assets/asphalt_04_disp_1k.png",
+    "02_assets/asphalt_04_nor_gl_1k.exr",
+    "02_assets/asphalt_04_rough_1k.exr",
+    "03_cache/foam/density_0001.png"
+  ],
+  "cache": "03_cache/cache",
+  "samples": 24,
+  "frames": {
+    "1": [
+      41566,
+      {
+        "Spray": 0,
+        "Bubbles": 0,
+        "Foam": 0
+      }
+    ],
+    "45": [
+      44774,
+      {
+        "Spray": 1740,
+        "Bubbles": 44851,
+        "Foam": 37185
+      }
+    ],
+    "67": [
+      45414,
+      {
+        "Spray": 2641,
+        "Bubbles": 67129,
+        "Foam": 54349
+      }
+    ],
+    "78": [
+      44834,
+      {
+        "Spray": 2265,
+        "Bubbles": 68814,
+        "Foam": 46054
+      }
+    ],
+    "110": [
+      45576,
+      {
+        "Spray": 2564,
+        "Bubbles": 32023,
+        "Foam": 20409
+      }
+    ],
+    "121": [
+      45726,
+      {
+        "Spray": 1823,
+        "Bubbles": 25398,
+        "Foam": 22941
+      }
+    ],
+    "156": [
+      45072,
+      {
+        "Spray": 913,
+        "Bubbles": 22933,
+        "Foam": 23174
+      }
+    ]
+  },
+  "same_physical_host": true,
+  "device": "CPU",
+  "verified_manifest_entries": 975,
+  "manifest_sha256": "c4a2b7b5882c0961b09756c143d4d8751646663a51078ba0c33a7c66845939a8",
+  "frame_67_rgb_mae_16bit": 31.438408406575522,
+  "frame_67_rgb_p99": 321.0,
+  "matched_7_frames_to_prior_cold_open": true
+}
